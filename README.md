@@ -120,7 +120,6 @@ SmartEmailReply/
 ```json
 {
   "originalEmail": "string",
-  "tone": "professional|casual|formal",
   "context": "optional additional context"
 }
 ```
